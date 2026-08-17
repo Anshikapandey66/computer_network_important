@@ -634,4 +634,3 @@ VPN / Firewall / TLS
 Encryption
 ```
 
-> **Tip:** Full forms ke saath unka **meaning aur function** bhi yaad karo. Viva mein examiner aksar full form poochne ke baad immediately us protocol/device ka purpose bhi pooch leta hai.
